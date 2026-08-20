@@ -3,14 +3,14 @@
 【Hello, Friend.】
 </h1>
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=1FF741&size=45&center=true&vCenter=true&width=1000&lines=Hi!+My+name+is+Kayo+Ibiapino%3BI%27m+18+years+old%3BI%27m+from+Brazil%3BI%27m+a+FrontEnd+Developer%3BWelcome%21+%3A%29&font=Monaco)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=1FF741&size=45&center=true&vCenter=true&width=1000&lines=Hi!+My+name+is+Kayo+Ibiapino%3BI%27m+21+years+old%3BI%27m+from+Brazil%3BI%27m+a+FrontEnd+Developer%3BWelcome%21+%3A%29&font=Monaco)](https://git.io/typing-svg)
 
 
 
 
 <h2  style="color: #ba6771;">Overview ⭐</h2>
 
-<p style="color: #b38c7f;">Front-end developer, always coding something or learning something new.</p>
+<p style="color: #b38c7f;">Full-stack, always coding something or learning something new.</p>
 
 <div align="center">
   <a href="https://github.com/fishman2004">
