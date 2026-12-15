@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-escuro.svg">
-  <img src="assets/banner-claro.svg" width="100%" alt="Kayo Ibiapino, analista de dados e desenvolvedor. Da planilha manual ao sistema que roda sozinho.">
+  <img src="assets/banner-claro.svg" width="100%" alt="Kayo Ibiapino, analista de dados e desenvolvedor. Da planilha manual ao sistema completo.">
 </picture>
 
 Trabalho com análise de dados comerciais e crio ferramentas para as tarefas que a equipe ainda faz à mão: atualizar planilhas, enviar relatórios e acompanhar demandas. Começo pelo problema de quem usa e entrego algo que funciona no dia a dia.
