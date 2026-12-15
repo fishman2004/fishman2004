@@ -1,3 +1,5 @@
+<p align="right"><b>Português</b> &nbsp;|&nbsp; <a href="https://github.com/fishman2004/fishman2004/blob/main/README.en.md">English</a></p>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/capa-escuro.svg">
   <img src="assets/capa-claro.svg" width="100%" alt="Kayo Ibiapino, analista de dados e desenvolvedor. Do manual ao sistema completo.">
