@@ -18,10 +18,11 @@ Trabalho com análise de dados comerciais e crio ferramentas para as tarefas que
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/fishman2004/pombo"><img src="https://raw.githubusercontent.com/fishman2004/pombo/HEAD/docs/imagens/tela-hoje.jpg" alt="Tela do Pombo com a linha do tempo dos envios do dia"></a>
+      <a href="https://pombo-two.vercel.app/?lang=pt"><img src="https://raw.githubusercontent.com/fishman2004/pombo/HEAD/docs/imagens/tela-hoje.jpg" alt="Tela do Pombo com a linha do tempo dos envios do dia"></a>
       <h3><a href="https://github.com/fishman2004/pombo">Pombo</a></h3>
       <p>Envia relatórios por e-mail e WhatsApp no horário certo, só quando o arquivo foi atualizado, e registra tudo.</p>
       <p><sub><b>Ganho estimado:</b> cerca de 3,5 h por mês por analista (10 min por dia útil).</sub></p>
+      <p><a href="https://pombo-two.vercel.app/?lang=pt"><img src="assets/testar-pombo.svg" height="36" alt="Testar o Pombo agora"></a></p>
       <p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icones/python-escuro.svg"><img src="assets/icones/python-claro.svg" width="26" height="26" alt="Python" title="Python"></picture>&nbsp;<img src="assets/icones/fastapi.svg" width="26" height="26" alt="FastAPI" title="FastAPI">&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="assets/icones/excel-escuro.svg"><img src="assets/icones/excel-claro.svg" width="26" height="26" alt="Excel" title="Excel"></picture></p>
     </td>
     <td width="50%" valign="top">

@@ -18,10 +18,11 @@ I work with sales data analysis and build tools for the tasks teams still do by 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/fishman2004/pombo"><img src="https://raw.githubusercontent.com/fishman2004/pombo/HEAD/docs/imagens/tela-hoje.jpg" alt="Pombo screen with the timeline of the day's deliveries"></a>
+      <a href="https://pombo-two.vercel.app/?lang=en"><img src="https://raw.githubusercontent.com/fishman2004/pombo/HEAD/docs/imagens/tela-hoje.jpg" alt="Pombo screen with the timeline of the day's deliveries"></a>
       <h3><a href="https://github.com/fishman2004/pombo">Pombo</a></h3>
       <p>Sends reports by email and WhatsApp on schedule, only when the file has been updated, and logs everything.</p>
       <p><sub><b>Estimated time saved:</b> about 3.5 h per month per analyst (10 min per working day).</sub></p>
+      <p><a href="https://pombo-two.vercel.app/?lang=en"><img src="assets/testar-pombo-en.svg" height="36" alt="Try Pombo live"></a></p>
       <p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icones/python-escuro.svg"><img src="assets/icones/python-claro.svg" width="26" height="26" alt="Python" title="Python"></picture>&nbsp;<img src="assets/icones/fastapi.svg" width="26" height="26" alt="FastAPI" title="FastAPI">&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="assets/icones/excel-escuro.svg"><img src="assets/icones/excel-claro.svg" width="26" height="26" alt="Excel" title="Excel"></picture></p>
     </td>
     <td width="50%" valign="top">
