@@ -39,10 +39,11 @@ Trabalho com análise de dados comerciais e crio ferramentas para as tarefas que
       <p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icones/python-escuro.svg"><img src="assets/icones/python-claro.svg" width="26" height="26" alt="Python" title="Python"></picture>&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="assets/icones/react-escuro.svg"><img src="assets/icones/react-claro.svg" width="26" height="26" alt="React" title="React"></picture>&nbsp;<img src="assets/icones/typescript.svg" width="26" height="26" alt="TypeScript" title="TypeScript">&nbsp;<img src="assets/icones/sqlite.svg" width="26" height="26" alt="SQLite" title="SQLite"></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/fishman2004/SOMA"><img src="https://raw.githubusercontent.com/fishman2004/SOMA/HEAD/src/app/opengraph-image.png" alt="Capa do SOMA"></a>
+      <a href="https://soma-site-xi.vercel.app/"><img src="https://raw.githubusercontent.com/fishman2004/SOMA/HEAD/src/app/opengraph-image.png" alt="Capa do SOMA"></a>
       <h3><a href="https://github.com/fishman2004/SOMA">SOMA</a></h3>
       <p>Plataforma gratuita de estudos para o ENEM, com prática, caderno de erros, simulados e revisão.</p>
       <p><sub><b>Conteúdo:</b> 45 questões autorais e 20 moldes que geram questões novas.</sub></p>
+      <p><a href="https://soma-site-xi.vercel.app/"><img src="assets/testar-soma.svg" height="36" alt="Testar o SOMA agora"></a></p>
       <p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icones/nextjs-escuro.svg"><img src="assets/icones/nextjs-claro.svg" width="26" height="26" alt="Next.js" title="Next.js"></picture>&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="assets/icones/react-escuro.svg"><img src="assets/icones/react-claro.svg" width="26" height="26" alt="React" title="React"></picture>&nbsp;<img src="assets/icones/typescript.svg" width="26" height="26" alt="TypeScript" title="TypeScript">&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="assets/icones/tailwind-escuro.svg"><img src="assets/icones/tailwind-claro.svg" width="26" height="26" alt="Tailwind CSS" title="Tailwind CSS"></picture></p>
     </td>
   </tr>
